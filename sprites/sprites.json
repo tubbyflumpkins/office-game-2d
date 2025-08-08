@@ -1,0 +1,14 @@
+{
+  "player": "player/player.png",
+  "player_walk_1": "player/player_walk_1.png",
+  "player_walk_2": "player/player_walk_2.png",
+  "desk": "furniture/desk.png",
+  "chair": "furniture/chair.png",
+  "reception": "furniture/reception.png",
+  "water_cooler": "furniture/water_cooler.png",
+  "plant": "furniture/plant.png",
+  "meeting_table": "furniture/meeting_table.png",
+  "filing_cabinet": "furniture/filing_cabinet.png",
+  "wall": "tiles/wall.png",
+  "floor_tile": "tiles/floor_tile.png"
+}
